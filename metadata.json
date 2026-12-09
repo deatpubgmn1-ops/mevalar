@@ -1,0 +1,8 @@
+{
+  "name": "Mevalar Olami",
+  "description": "Tabiiy mevalar, ularning foydali xususiyatlari, vitaminlar jadvali va sog‘lom ovqatlanish bo‘yicha o‘zbek tilidagi zamonaviy qo‘llanma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

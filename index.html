@@ -1,0 +1,2439 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mevalar Olami — Tabiiy mevalar va vitaminlar qo‘llanmasi</title>
+    <meta
+      name="description"
+      content="Tabiiy mevalar, ularning foydali xususiyatlari, vitaminlar jadvali va sog‘lom ovqatlanish bo‘yicha o‘zbek tilidagi zamonaviy qo‘llanma."
+    />
+    <meta property="og:title" content="Mevalar Olami — Tabiiy mevalar va vitaminlar qo‘llanmasi" />
+    <meta
+      property="og:description"
+      content="Tabiiy mevalar, ularning foydali xususiyatlari, vitaminlar jadvali va sog‘lom ovqatlanish bo‘yicha o‘zbek tilidagi zamonaviy qo‘llanma."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-white: #ffffff;
+        --bg-cream: #faf7f0;
+        --bg-surface: #f4efe3;
+        --border-hairline: #e6dfd1;
+        --text-ink: #182219;
+        --text-muted: #4e5b4f;
+        --text-soft: #6d796e;
+        --green: #2e7d32;
+        --green-hover: #236327;
+        --green-tint: #eef5ee;
+        --orange: #ff6f00;
+        --orange-hover: #e06100;
+        --yellow: #fbc02d;
+        --shadow-card: 0 10px 28px -18px rgba(24, 34, 25, 0.25);
+        --shadow-modal: 0 28px 70px -20px rgba(15, 24, 16, 0.42);
+        --radius-sm: 8px;
+        --radius-md: 12px;
+        --radius-lg: 16px;
+        --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+        --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+        --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 84px;
+      }
+
+      body {
+        margin: 0;
+        font-family: var(--font-body);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--text-ink);
+        background-color: var(--bg-white);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      button,
+      input {
+        font-family: inherit;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--orange);
+        outline-offset: 2px;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      /* Sticky Top Bar: 3-Zone Contract & 15% Mobile Height Cap */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background-color: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+        height: 68px;
+      }
+
+      .brand-wordmark {
+        font-family: var(--font-display);
+        font-size: 1.375rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--green);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .primary-nav {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+      }
+
+      .nav-link {
+        position: relative;
+        font-size: 0.9375rem;
+        font-weight: 500;
+        color: var(--text-muted);
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding: 6px 0;
+        transition: color 180ms var(--ease-out);
+      }
+
+      .nav-link::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 2px;
+        background-color: var(--green);
+        transform: scaleX(0);
+        transform-origin: left center;
+        transition: transform 180ms var(--ease-out);
+      }
+
+      .nav-link:hover,
+      .nav-link:focus-visible {
+        color: var(--text-ink);
+      }
+
+      .nav-link:hover::after,
+      .nav-link.is-active::after {
+        transform: scaleX(1);
+      }
+
+      .header-search-wrap {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-shrink: 0;
+      }
+
+      .search-field {
+        position: relative;
+        display: flex;
+        align-items: center;
+        width: 240px;
+      }
+
+      .search-icon {
+        position: absolute;
+        left: 12px;
+        width: 16px;
+        height: 16px;
+        color: var(--text-soft);
+        pointer-events: none;
+      }
+
+      .search-input {
+        width: 100%;
+        height: 40px;
+        padding: 0 34px 0 36px;
+        font-size: 0.875rem;
+        color: var(--text-ink);
+        background-color: var(--bg-cream);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-sm);
+        transition: border-color 180ms var(--ease-out), background-color 180ms var(--ease-out);
+      }
+
+      .search-input::placeholder {
+        color: var(--text-soft);
+      }
+
+      .search-input:focus {
+        outline: none;
+        border-color: var(--green);
+        background-color: var(--bg-white);
+      }
+
+      .search-clear-btn {
+        position: absolute;
+        right: 6px;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        width: 26px;
+        height: 26px;
+        border: none;
+        border-radius: 6px;
+        background: transparent;
+        color: var(--text-muted);
+        cursor: pointer;
+        font-size: 1rem;
+        line-height: 1;
+      }
+
+      .search-clear-btn.is-visible {
+        display: inline-flex;
+      }
+
+      .search-clear-btn:hover {
+        background-color: var(--border-hairline);
+        color: var(--text-ink);
+      }
+
+      .mobile-menu-btn {
+        display: none;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-sm);
+        background-color: var(--bg-white);
+        color: var(--text-ink);
+        cursor: pointer;
+      }
+
+      .mobile-drawer {
+        display: none;
+        border-top: 1px solid var(--border-hairline);
+        background-color: var(--bg-white);
+        padding: 16px 24px 20px;
+      }
+
+      .mobile-drawer.is-open {
+        display: block;
+      }
+
+      .mobile-nav-list {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .mobile-nav-link {
+        display: block;
+        padding: 10px 4px;
+        font-size: 1rem;
+        font-weight: 500;
+        color: var(--text-ink);
+        border-bottom: 1px solid var(--bg-surface);
+      }
+
+      /* Hero Section */
+      .hero-section {
+        padding: 28px 0 0;
+        background-color: var(--bg-white);
+      }
+
+      .hero-banner {
+        position: relative;
+        min-height: 480px;
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        background-color: #1c2a1e;
+        display: flex;
+        align-items: center;
+      }
+
+      .hero-media {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .hero-scrim {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          98deg,
+          rgba(16, 28, 17, 0.88) 0%,
+          rgba(16, 28, 17, 0.68) 48%,
+          rgba(16, 28, 17, 0.28) 100%
+        );
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 640px;
+        padding: 56px 52px;
+        color: #ffffff;
+      }
+
+      .hero-kicker {
+        margin: 0 0 14px;
+        font-size: 0.875rem;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        color: var(--yellow);
+      }
+
+      .hero-title {
+        margin: 0 0 18px;
+        font-family: var(--font-display);
+        font-size: clamp(2.25rem, 4.2vw, 3.5rem);
+        font-weight: 700;
+        line-height: 1.1;
+        letter-spacing: -0.025em;
+        color: #ffffff;
+        text-wrap: balance;
+      }
+
+      .hero-subtitle {
+        margin: 0 0 30px;
+        font-size: 1.0625rem;
+        line-height: 1.65;
+        color: rgba(255, 255, 255, 0.9);
+        max-width: 54ch;
+      }
+
+      .hero-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        min-height: 46px;
+        padding: 12px 26px;
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: #ffffff;
+        background-color: var(--green);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: var(--radius-sm);
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out);
+      }
+
+      .hero-cta:hover {
+        background-color: var(--green-hover);
+        transform: translateY(-1px);
+      }
+
+      /* Hero Proof Strip */
+      .metrics-strip {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        background-color: var(--bg-cream);
+        margin-top: 24px;
+      }
+
+      .metric-cell {
+        padding: 20px 24px;
+        border-right: 1px solid var(--border-hairline);
+      }
+
+      .metric-cell:last-child {
+        border-right: none;
+      }
+
+      .metric-value {
+        display: block;
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        font-weight: 700;
+        line-height: 1.2;
+        color: var(--green);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .metric-label {
+        display: block;
+        margin-top: 4px;
+        font-size: 0.875rem;
+        color: var(--text-muted);
+      }
+
+      /* Section Shared Layout */
+      .section-block {
+        padding: 72px 0;
+      }
+
+      .section-block--cream {
+        background-color: var(--bg-cream);
+        border-top: 1px solid var(--border-hairline);
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .section-header {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 32px;
+      }
+
+      .section-kicker {
+        margin: 0 0 8px;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--orange);
+      }
+
+      .section-title {
+        margin: 0;
+        font-family: var(--font-display);
+        font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+        font-weight: 700;
+        line-height: 1.18;
+        letter-spacing: -0.02em;
+        color: var(--text-ink);
+        text-wrap: balance;
+      }
+
+      .section-desc {
+        margin: 8px 0 0;
+        max-width: 60ch;
+        color: var(--text-muted);
+        font-size: 1rem;
+      }
+
+      /* Filter Toolbar */
+      .catalog-controls {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 32px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .filter-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        padding: 5px;
+        background-color: var(--bg-cream);
+        border: 1px solid var(--border-hairline);
+        border-radius: 10px;
+      }
+
+      .filter-btn {
+        min-height: 40px;
+        padding: 8px 16px;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--text-muted);
+        background-color: transparent;
+        border: none;
+        border-radius: 7px;
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out);
+      }
+
+      .filter-btn:hover {
+        color: var(--text-ink);
+        background-color: rgba(46, 125, 50, 0.08);
+      }
+
+      .filter-btn.is-active {
+        background-color: var(--green);
+        color: #ffffff;
+      }
+
+      .catalog-count {
+        font-size: 0.875rem;
+        color: var(--text-soft);
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+
+      /* Fruit Grid */
+      .fruit-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 28px;
+      }
+
+      .fruit-card {
+        display: flex;
+        flex-direction: column;
+        background-color: var(--bg-white);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        transition: transform 180ms var(--ease-out), box-shadow 180ms var(--ease-out), border-color 180ms var(--ease-out);
+      }
+
+      .fruit-card:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-card);
+        border-color: #d7cebc;
+      }
+
+      .fruit-card-media {
+        position: relative;
+        aspect-ratio: 4 / 3;
+        width: 100%;
+        background-color: var(--bg-cream);
+        overflow: hidden;
+      }
+
+      .fruit-card-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 280ms var(--ease-out);
+      }
+
+      .fruit-card:hover .fruit-card-media img {
+        transform: scale(1.03);
+      }
+
+      .fruit-svg-art {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: radial-gradient(circle at 30% 25%, #fffdf8 0%, #f4ede0 100%);
+      }
+
+      .fruit-svg-art svg {
+        width: 82%;
+        height: 82%;
+      }
+
+      .fruit-card-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        padding: 22px 24px 24px;
+      }
+
+      /* Zero-pill metadata kicker */
+      .fruit-meta-line {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.8125rem;
+        font-weight: 500;
+        color: var(--text-soft);
+        margin-bottom: 8px;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .fruit-meta-cat {
+        color: var(--green);
+        font-weight: 600;
+      }
+
+      .fruit-title {
+        margin: 0 0 10px;
+        font-family: var(--font-display);
+        font-size: 1.375rem;
+        font-weight: 700;
+        line-height: 1.25;
+        color: var(--text-ink);
+      }
+
+      .fruit-desc {
+        margin: 0 0 20px;
+        font-size: 0.9375rem;
+        line-height: 1.6;
+        color: var(--text-muted);
+        flex: 1;
+      }
+
+      .fruit-detail-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: 100%;
+        min-height: 42px;
+        padding: 10px 18px;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--green);
+        background-color: var(--green-tint);
+        border: 1px solid rgba(46, 125, 50, 0.22);
+        border-radius: var(--radius-sm);
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+      }
+
+      .fruit-detail-btn:hover {
+        background-color: var(--green);
+        border-color: var(--green);
+        color: #ffffff;
+      }
+
+      .empty-state {
+        grid-column: 1 / -1;
+        text-align: center;
+        padding: 56px 24px;
+        background-color: var(--bg-cream);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+      }
+
+      .empty-state h3 {
+        margin: 0 0 8px;
+        font-family: var(--font-display);
+        font-size: 1.375rem;
+        color: var(--text-ink);
+      }
+
+      .empty-state p {
+        margin: 0 0 20px;
+        color: var(--text-muted);
+      }
+
+      .reset-filter-btn {
+        min-height: 42px;
+        padding: 10px 22px;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: #ffffff;
+        background-color: var(--orange);
+        border: none;
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        transition: background-color 160ms var(--ease-out);
+      }
+
+      .reset-filter-btn:hover {
+        background-color: var(--orange-hover);
+      }
+
+      /* Vitaminlar Jadvali (Nutritional Comparison Table) */
+      .table-toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 20px;
+      }
+
+      .sort-label {
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--text-muted);
+      }
+
+      .sort-btn {
+        min-height: 36px;
+        padding: 6px 14px;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--text-muted);
+        background-color: var(--bg-white);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-sm);
+        white-space: nowrap;
+        cursor: pointer;
+        transition: border-color 160ms var(--ease-out), color 160ms var(--ease-out), background-color 160ms var(--ease-out);
+      }
+
+      .sort-btn:hover {
+        border-color: var(--green);
+        color: var(--text-ink);
+      }
+
+      .sort-btn.is-active {
+        background-color: var(--green);
+        border-color: var(--green);
+        color: #ffffff;
+      }
+
+      .table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+        background-color: var(--bg-white);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+      }
+
+      .vitamin-table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+        min-width: 720px;
+      }
+
+      .vitamin-table th {
+        padding: 15px 18px;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--text-muted);
+        background-color: var(--bg-surface);
+        border-bottom: 1px solid var(--border-hairline);
+        white-space: nowrap;
+      }
+
+      .vitamin-table td {
+        padding: 14px 18px;
+        font-size: 0.9375rem;
+        color: var(--text-ink);
+        border-bottom: 1px solid var(--border-hairline);
+        vertical-align: middle;
+      }
+
+      .vitamin-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .vitamin-table tbody tr:hover {
+        background-color: var(--bg-cream);
+      }
+
+      .num-cell {
+        font-family: var(--font-mono);
+        font-size: 0.875rem;
+        font-variant-numeric: tabular-nums;
+        color: var(--text-ink);
+      }
+
+      .table-fruit-btn {
+        padding: 0;
+        border: none;
+        background: transparent;
+        font-weight: 600;
+        color: var(--green);
+        cursor: pointer;
+        text-align: left;
+      }
+
+      .table-fruit-btn:hover {
+        text-decoration: underline;
+      }
+
+      /* Articles Section */
+      .articles-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 28px;
+      }
+
+      .article-card {
+        display: flex;
+        flex-direction: column;
+        padding: 28px;
+        background-color: var(--bg-white);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        transition: transform 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+      }
+
+      .article-card:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-card);
+      }
+
+      .article-index-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-bottom: 16px;
+        margin-bottom: 18px;
+        border-bottom: 1px solid var(--border-hairline);
+        font-size: 0.8125rem;
+        color: var(--text-soft);
+      }
+
+      .article-number {
+        font-family: var(--font-mono);
+        font-weight: 500;
+        color: var(--orange);
+      }
+
+      .article-title {
+        margin: 0 0 12px;
+        font-family: var(--font-display);
+        font-size: 1.3125rem;
+        font-weight: 700;
+        line-height: 1.3;
+        color: var(--text-ink);
+        text-wrap: balance;
+      }
+
+      .article-excerpt {
+        margin: 0 0 22px;
+        font-size: 0.9375rem;
+        line-height: 1.65;
+        color: var(--text-muted);
+        flex: 1;
+      }
+
+      .article-read-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        align-self: flex-start;
+        min-height: 40px;
+        padding: 8px 16px;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--text-ink);
+        background-color: var(--bg-cream);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-sm);
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color 160ms var(--ease-out), border-color 160ms var(--ease-out), color 160ms var(--ease-out);
+      }
+
+      .article-read-btn:hover {
+        background-color: var(--orange);
+        border-color: var(--orange);
+        color: #ffffff;
+      }
+
+      /* Footer */
+      .site-footer {
+        background-color: #162118;
+        color: #eef2ee;
+        padding: 56px 0 32px;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.3fr 0.9fr 1.2fr;
+        gap: 44px;
+        padding-bottom: 40px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      }
+
+      .footer-brand {
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #ffffff;
+        margin: 0 0 12px;
+      }
+
+      .footer-text {
+        margin: 0;
+        color: rgba(238, 242, 238, 0.78);
+        font-size: 0.9375rem;
+        max-width: 38ch;
+        line-height: 1.65;
+      }
+
+      .footer-heading {
+        margin: 0 0 14px;
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: var(--yellow);
+      }
+
+      .footer-links {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .footer-links a {
+        color: rgba(238, 242, 238, 0.82);
+        font-size: 0.9375rem;
+        transition: color 160ms var(--ease-out);
+      }
+
+      .footer-links a:hover {
+        color: #ffffff;
+      }
+
+      .newsletter-form {
+        display: flex;
+        gap: 10px;
+        margin-top: 14px;
+      }
+
+      .newsletter-input {
+        flex: 1;
+        min-width: 0;
+        height: 44px;
+        padding: 0 14px;
+        font-size: 0.9375rem;
+        color: #ffffff;
+        background-color: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        border-radius: var(--radius-sm);
+      }
+
+      .newsletter-input::placeholder {
+        color: rgba(238, 242, 238, 0.56);
+      }
+
+      .newsletter-input:focus {
+        outline: none;
+        border-color: var(--yellow);
+        background-color: rgba(255, 255, 255, 0.12);
+      }
+
+      .newsletter-submit {
+        height: 44px;
+        padding: 0 20px;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--text-ink);
+        background-color: var(--yellow);
+        border: none;
+        border-radius: var(--radius-sm);
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        transition: background-color 160ms var(--ease-out);
+      }
+
+      .newsletter-submit:hover {
+        background-color: #f9b000;
+      }
+
+      .newsletter-feedback {
+        margin: 10px 0 0;
+        min-height: 22px;
+        font-size: 0.875rem;
+        color: #a5d6a7;
+      }
+
+      .newsletter-feedback.is-error {
+        color: #ffab91;
+      }
+
+      .footer-bottom {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding-top: 24px;
+        font-size: 0.875rem;
+        color: rgba(238, 242, 238, 0.65);
+      }
+
+      /* Modals */
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 80;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        background-color: rgba(15, 23, 16, 0.64);
+        backdrop-filter: blur(4px);
+      }
+
+      .modal-backdrop.is-open {
+        display: flex;
+      }
+
+      .modal-dialog {
+        position: relative;
+        width: 100%;
+        max-width: 780px;
+        max-height: calc(100vh - 40px);
+        overflow-y: auto;
+        background-color: var(--bg-white);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-modal);
+        animation: modalEnter 180ms var(--ease-out);
+      }
+
+      @keyframes modalEnter {
+        from {
+          opacity: 0;
+          transform: translateY(8px) scale(0.985);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+
+      .modal-close-btn {
+        position: absolute;
+        top: 16px;
+        right: 16px;
+        z-index: 5;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border: 1px solid var(--border-hairline);
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.95);
+        color: var(--text-ink);
+        font-size: 1.375rem;
+        line-height: 1;
+        cursor: pointer;
+        transition: background-color 160ms var(--ease-out);
+      }
+
+      .modal-close-btn:hover {
+        background-color: var(--bg-cream);
+      }
+
+      .modal-fruit-layout {
+        display: grid;
+        grid-template-columns: 1fr 1.25fr;
+        align-items: stretch;
+      }
+
+      .modal-fruit-media {
+        background-color: var(--bg-cream);
+        min-height: 280px;
+      }
+
+      .modal-fruit-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .modal-fruit-body {
+        padding: 32px 32px 30px;
+      }
+
+      .modal-kicker {
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--green);
+        margin: 0 0 6px;
+      }
+
+      .modal-title {
+        margin: 0 0 12px;
+        font-family: var(--font-display);
+        font-size: 1.875rem;
+        font-weight: 700;
+        line-height: 1.18;
+        color: var(--text-ink);
+      }
+
+      .modal-summary {
+        margin: 0 0 20px;
+        font-size: 0.9375rem;
+        color: var(--text-muted);
+      }
+
+      .modal-specs-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-bottom: 22px;
+      }
+
+      .spec-box {
+        padding: 12px 14px;
+        background-color: var(--bg-cream);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-sm);
+      }
+
+      .spec-label {
+        display: block;
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--text-soft);
+        margin-bottom: 3px;
+      }
+
+      .spec-value {
+        display: block;
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: var(--text-ink);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .benefits-heading {
+        margin: 0 0 10px;
+        font-size: 0.9375rem;
+        font-weight: 700;
+        color: var(--text-ink);
+      }
+
+      .benefits-list {
+        margin: 0;
+        padding-left: 18px;
+        color: var(--text-muted);
+        font-size: 0.9375rem;
+      }
+
+      .benefits-list li {
+        margin-bottom: 6px;
+      }
+
+      .article-modal-body {
+        padding: 36px 38px 34px;
+      }
+
+      .article-modal-body p {
+        margin: 0 0 14px;
+        color: var(--text-muted);
+        line-height: 1.72;
+      }
+
+      .article-modal-body ul {
+        margin: 14px 0 0;
+        padding-left: 20px;
+        color: var(--text-ink);
+      }
+
+      .article-modal-body li {
+        margin-bottom: 8px;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+        }
+      }
+
+      /* Tablet */
+      @media (max-width: 1024px) {
+        .fruit-grid,
+        .articles-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .metrics-strip {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .metric-cell:nth-child(2) {
+          border-right: none;
+        }
+
+        .metric-cell:nth-child(1),
+        .metric-cell:nth-child(2) {
+          border-bottom: 1px solid var(--border-hairline);
+        }
+
+        .footer-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (max-width: 920px) {
+        .primary-nav {
+          display: none;
+        }
+
+        .mobile-menu-btn {
+          display: inline-flex;
+        }
+
+        .header-inner {
+          gap: 12px;
+          height: 60px;
+        }
+
+        .search-field {
+          width: 190px;
+        }
+      }
+
+      /* Mobile */
+      @media (max-width: 640px) {
+        .container {
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+
+        .brand-wordmark {
+          font-size: 1.15rem;
+        }
+
+        .search-field {
+          width: 148px;
+        }
+
+        .hero-banner {
+          min-height: 410px;
+        }
+
+        .hero-content {
+          padding: 36px 24px;
+        }
+
+        .hero-scrim {
+          background: linear-gradient(
+            180deg,
+            rgba(16, 28, 17, 0.72) 0%,
+            rgba(16, 28, 17, 0.86) 100%
+          );
+        }
+
+        .fruit-grid,
+        .articles-grid,
+        .metrics-strip,
+        .footer-grid,
+        .modal-fruit-layout,
+        .modal-specs-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .metric-cell {
+          border-right: none;
+          border-bottom: 1px solid var(--border-hairline);
+        }
+
+        .metric-cell:last-child {
+          border-bottom: none;
+        }
+
+        .section-block {
+          padding: 52px 0;
+        }
+
+        .newsletter-form {
+          flex-direction: column;
+        }
+
+        .modal-fruit-body,
+        .article-modal-body {
+          padding: 24px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#bosh-sahifa" class="brand-wordmark">Mevalar Olami</a>
+
+        <nav class="primary-nav" aria-label="Asosiy menyu">
+          <a href="#bosh-sahifa" class="nav-link is-active">Bosh sahifa</a>
+          <a href="#katalog" class="nav-link">Katalog</a>
+          <a href="#vitaminlar" class="nav-link">Vitaminlar jadvali</a>
+          <a href="#maqolalar" class="nav-link">Foydali maqolalar</a>
+        </nav>
+
+        <div class="header-search-wrap">
+          <div class="search-field">
+            <svg
+              class="search-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              id="fruitSearchInput"
+              type="search"
+              class="search-input"
+              placeholder="Meva qidirish..."
+              aria-label="Meva nomi bo‘yicha qidirish"
+              autocomplete="off"
+            />
+            <button
+              id="searchClearBtn"
+              type="button"
+              class="search-clear-btn"
+              aria-label="Qidiruvni tozalash"
+            >
+              ×
+            </button>
+          </div>
+
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            class="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+            aria-label="Menyuni ochish"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobileDrawer" class="mobile-drawer">
+        <nav class="mobile-nav-list" aria-label="Mobil menyu">
+          <a href="#bosh-sahifa" class="mobile-nav-link">Bosh sahifa</a>
+          <a href="#katalog" class="mobile-nav-link">Katalog</a>
+          <a href="#vitaminlar" class="mobile-nav-link">Vitaminlar jadvali</a>
+          <a href="#maqolalar" class="mobile-nav-link">Foydali maqolalar</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="bosh-sahifa" class="hero-section">
+        <div class="container">
+          <div class="hero-banner">
+            <img
+              src="/src/assets/images/hero_fruit_harvest_1796809189341.jpg"
+              alt="Yangi uzilgan olma, apelsin, anor, mango va qulupnay mevalari"
+              class="hero-media"
+              referrerpolicy="no-referrer"
+              onerror="this.style.display='none'"
+            />
+            <div class="hero-scrim" aria-hidden="true"></div>
+            <div class="hero-content">
+              <p class="hero-kicker">Tabiiy salomatlik va vitaminlar ensiklopediyasi</p>
+              <h1 class="hero-title">Tabiatning eng sara mevalari va foydali sirlari</h1>
+              <p class="hero-subtitle">
+                Har bir mevaning kelib chiqishi, 100 grammdagi quvvati, vitamin tarkibi va
+                kundalik salomatlikka qo‘shadigan hissasini bir sahifada kashf eting.
+              </p>
+              <a href="#katalog" class="hero-cta">
+                Mevalarni kashf etish
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="metrics-strip" aria-label="Qo‘llanma ko‘rsatkichlari">
+            <div class="metric-cell">
+              <span class="metric-value">12 xil</span>
+              <span class="metric-label">Ommabop va shifobaxsh mevalar</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-value">4 toifa</span>
+              <span class="metric-label">Sitrus, tropik, bog‘ va rezavorlar</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-value">100 g</span>
+              <span class="metric-label">Aniq kaloriya va vitamin hisobi</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-value">3 maqola</span>
+              <span class="metric-label">Mavsumiy ovqatlanish tavsiyalari</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Category Filter & Fruit Catalog -->
+      <section id="katalog" class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">Interaktiv katalog</p>
+              <h2 class="section-title">Mevalar katalogi</h2>
+              <p class="section-desc">
+                Mevalarni toifa bo‘yicha saralang yoki yuqoridagi qidiruv maydoni orqali kerakli mevani tez toping.
+              </p>
+            </div>
+          </div>
+
+          <div class="catalog-controls">
+            <div class="filter-tabs" role="tablist" aria-label="Meva toifalari">
+              <button type="button" class="filter-btn is-active" data-category="Barchasi" role="tab" aria-selected="true">
+                Barchasi
+              </button>
+              <button type="button" class="filter-btn" data-category="Sitrus mevalar" role="tab" aria-selected="false">
+                Sitrus mevalar
+              </button>
+              <button type="button" class="filter-btn" data-category="Tropik mevalar" role="tab" aria-selected="false">
+                Tropik mevalar
+              </button>
+              <button type="button" class="filter-btn" data-category="Bog' mevalari" role="tab" aria-selected="false">
+                Bog' mevalari
+              </button>
+              <button type="button" class="filter-btn" data-category="Rezavorlar" role="tab" aria-selected="false">
+                Rezavorlar
+              </button>
+            </div>
+
+            <span id="catalogCount" class="catalog-count" aria-live="polite">12 ta meva ko‘rsatilmoqda</span>
+          </div>
+
+          <div id="fruitGrid" class="fruit-grid"></div>
+        </div>
+      </section>
+
+      <!-- Vitaminlar Jadvali -->
+      <section id="vitaminlar" class="section-block section-block--cream">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">Ozuqaviy taqqoslash (100 g hisobida)</p>
+              <h2 class="section-title">Vitaminlar va quvvat jadvali</h2>
+              <p class="section-desc">
+                Har 100 gramm yangi mevadagi energiya qiymati, C vitamini, kaliy va oziq tolalari miqdorini solishtiring.
+              </p>
+            </div>
+          </div>
+
+          <div class="table-toolbar" role="group" aria-label="Jadvalni saralash">
+            <span class="sort-label">Saralash:</span>
+            <button type="button" class="sort-btn is-active" data-sort="name">Nomi (A–Z)</button>
+            <button type="button" class="sort-btn" data-sort="calories">Eng kam kaloriya</button>
+            <button type="button" class="sort-btn" data-sort="vitC">Vitamin C ko‘pligi</button>
+            <button type="button" class="sort-btn" data-sort="potassium">Kaliy ko‘pligi</button>
+          </div>
+
+          <div class="table-wrapper">
+            <table class="vitamin-table">
+              <thead>
+                <tr>
+                  <th>Meva nomi</th>
+                  <th>Toifa</th>
+                  <th>Kaloriya (100 g)</th>
+                  <th>Vitamin C</th>
+                  <th>Kaliy</th>
+                  <th>Tolalar</th>
+                  <th>Asosiy vitaminlar</th>
+                </tr>
+              </thead>
+              <tbody id="vitaminTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Thematic Articles & Health Tips -->
+      <section id="maqolalar" class="section-block">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">Sog‘lom hayot kutubxonasi</p>
+              <h2 class="section-title">Foydali Maslahatlar va Maqolalar</h2>
+              <p class="section-desc">
+                Mevalardan maksimal foyda olish, immunitetni mustahkamlash va hosilni yangidek saqlash bo‘yicha amaliy tavsiyalar.
+              </p>
+            </div>
+          </div>
+
+          <div id="articlesGrid" class="articles-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h2 class="footer-brand">Mevalar Olami</h2>
+            <p class="footer-text">
+              Tabiiy mevalar, ularning ozuqaviy tarkibi va kundalik ratsiondagi o‘rni haqida ishonchli, tushunarli va zamonaviy qo‘llanma.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Tezkor havolalar</h3>
+            <ul class="footer-links">
+              <li><a href="#bosh-sahifa">Bosh sahifa</a></li>
+              <li><a href="#katalog">Mevalar katalogi</a></li>
+              <li><a href="#vitaminlar">Vitaminlar jadvali</a></li>
+              <li><a href="#maqolalar">Foydali maqolalar</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Haftalik foydali tavsiyalar</h3>
+            <p class="footer-text">
+              Mavsumiy mevalar va sog‘lom ovqatlanish bo‘yicha yangi maqolalarni elektron pochtangizda oling.
+            </p>
+            <form id="newsletterForm" class="newsletter-form" novalidate>
+              <input
+                id="newsletterEmail"
+                type="email"
+                class="newsletter-input"
+                placeholder="Elektron pochta manzilingiz"
+                aria-label="Elektron pochta manzilingiz"
+                required
+              />
+              <button type="submit" class="newsletter-submit">Obuna bo‘lish</button>
+            </form>
+            <p id="newsletterFeedback" class="newsletter-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 Mevalar Olami. Barcha huquqlar himoyalangan.</span>
+          <span>O‘zbek tilidagi tabiiy salomatlik qo‘llanmasi</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Detailed Fruit Modal -->
+    <div id="fruitModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="fruitModalTitle">
+      <div class="modal-dialog">
+        <button id="fruitModalClose" type="button" class="modal-close-btn" aria-label="Oynani yopish">×</button>
+        <div id="fruitModalContent"></div>
+      </div>
+    </div>
+
+    <!-- Article Reader Modal -->
+    <div id="articleModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="articleModalTitle">
+      <div class="modal-dialog">
+        <button id="articleModalClose" type="button" class="modal-close-btn" aria-label="Maqolani yopish">×</button>
+        <div id="articleModalContent"></div>
+      </div>
+    </div>
+
+    <script>
+      const FRUIT_SVGS = {
+        banan: `
+          <svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Banan illyustratsiyasi">
+            <defs>
+              <linearGradient id="bananBody" x1="60" y1="60" x2="250" y2="195" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFE05D" />
+                <stop offset="55%" stop-color="#FBC02D" />
+                <stop offset="100%" stop-color="#D99B08" />
+              </linearGradient>
+              <linearGradient id="bananBack" x1="80" y1="45" x2="265" y2="180" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FCE373" />
+                <stop offset="100%" stop-color="#C88D06" />
+              </linearGradient>
+            </defs>
+            <ellipse cx="165" cy="198" rx="95" ry="14" fill="rgba(24,34,25,0.08)" />
+            <path d="M98 62C112 126 168 170 250 156C258 154 265 162 258 171C212 198 124 192 84 128C70 105 74 75 88 58C92 53 97 56 98 62Z" fill="url(#bananBack)" />
+            <path d="M84 74C102 138 164 182 246 164C256 162 263 171 255 180C205 212 114 206 72 140C58 117 61 84 75 68C79 64 83 68 84 74Z" fill="url(#bananBody)" />
+            <path d="M86 84C108 142 162 178 232 168" stroke="#FFF4B8" stroke-width="5" stroke-linecap="round" opacity="0.7" />
+            <path d="M74 68L82 54C84 50 90 50 92 55L96 64" stroke="#6B5A28" stroke-width="5" stroke-linecap="round" />
+          </svg>
+        `,
+        uzum: `
+          <svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Uzum illyustratsiyasi">
+            <defs>
+              <radialGradient id="grapeBerry" cx="35%" cy="30%" r="68%">
+                <stop offset="0%" stop-color="#B06CE8" />
+                <stop offset="55%" stop-color="#6A2C91" />
+                <stop offset="100%" stop-color="#3F155C" />
+              </radialGradient>
+            </defs>
+            <ellipse cx="160" cy="204" rx="76" ry="12" fill="rgba(24,34,25,0.09)" />
+            <path d="M162 32C162 46 158 58 158 72" stroke="#5A3E24" stroke-width="5" stroke-linecap="round" />
+            <path d="M160 52C184 36 218 44 222 68C198 76 174 72 160 52Z" fill="#2E7D32" />
+            <path d="M160 52C140 38 114 44 108 64C128 72 148 68 160 52Z" fill="#43A047" />
+            <circle cx="132" cy="88" r="22" fill="url(#grapeBerry)" />
+            <circle cx="164" cy="86" r="23" fill="url(#grapeBerry)" />
+            <circle cx="192" cy="92" r="21" fill="url(#grapeBerry)" />
+            <circle cx="118" cy="118" r="21" fill="url(#grapeBerry)" />
+            <circle cx="150" cy="118" r="23" fill="url(#grapeBerry)" />
+            <circle cx="182" cy="120" r="22" fill="url(#grapeBerry)" />
+            <circle cx="136" cy="148" r="21" fill="url(#grapeBerry)" />
+            <circle cx="168" cy="150" r="21" fill="url(#grapeBerry)" />
+            <circle cx="152" cy="178" r="19" fill="url(#grapeBerry)" />
+            <circle cx="144" cy="110" r="5" fill="#FFFFFF" opacity="0.28" />
+            <circle cx="158" cy="78" r="5" fill="#FFFFFF" opacity="0.28" />
+            <circle cx="146" cy="170" r="4" fill="#FFFFFF" opacity="0.24" />
+          </svg>
+        `,
+        kivi: `
+          <svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kivi illyustratsiyasi">
+            <defs>
+              <radialGradient id="kiwiSkin" cx="35%" cy="35%" r="70%">
+                <stop offset="0%" stop-color="#9A7248" />
+                <stop offset="100%" stop-color="#604224" />
+              </radialGradient>
+              <radialGradient id="kiwiFlesh" cx="50%" cy="50%" r="60%">
+                <stop offset="0%" stop-color="#DCEB9D" />
+                <stop offset="35%" stop-color="#8BC34A" />
+                <stop offset="100%" stop-color="#4B8B23" />
+              </radialGradient>
+            </defs>
+            <ellipse cx="162" cy="194" rx="92" ry="13" fill="rgba(24,34,25,0.08)" />
+            <ellipse cx="126" cy="118" rx="64" ry="52" fill="url(#kiwiSkin)" />
+            <circle cx="194" cy="134" r="56" fill="#6F4D2A" />
+            <circle cx="194" cy="134" r="50" fill="url(#kiwiFlesh)" />
+            <ellipse cx="194" cy="134" rx="18" ry="15" fill="#F0F6CE" />
+            <g fill="#1F2419">
+              <circle cx="194" cy="106" r="2.2" />
+              <circle cx="209" cy="111" r="2.2" />
+              <circle cx="220" cy="124" r="2.2" />
+              <circle cx="220" cy="144" r="2.2" />
+              <circle cx="209" cy="157" r="2.2" />
+              <circle cx="194" cy="162" r="2.2" />
+              <circle cx="179" cy="157" r="2.2" />
+              <circle cx="168" cy="144" r="2.2" />
+              <circle cx="168" cy="124" r="2.2" />
+              <circle cx="179" cy="111" r="2.2" />
+            </g>
+          </svg>
+        `,
+        ananas: `
+          <svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ananas illyustratsiyasi">
+            <defs>
+              <linearGradient id="pineBody" x1="115" y1="88" x2="205" y2="202" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FBC02D" />
+                <stop offset="55%" stop-color="#F08A00" />
+                <stop offset="100%" stop-color="#B85B00" />
+              </linearGradient>
+            </defs>
+            <ellipse cx="160" cy="208" rx="58" ry="10" fill="rgba(24,34,25,0.09)" />
+            <path d="M160 22L144 76L176 76L160 22Z" fill="#2E7D32" />
+            <path d="M126 36L146 84L162 74L126 36Z" fill="#388E3C" />
+            <path d="M194 36L174 84L158 74L194 36Z" fill="#1B5E20" />
+            <path d="M108 58L142 90L156 78L108 58Z" fill="#43A047" />
+            <path d="M212 58L178 90L164 78L212 58Z" fill="#2E7D32" />
+            <rect x="116" y="76" width="88" height="122" rx="44" fill="url(#pineBody)" />
+            <g stroke="#8E4200" stroke-width="2" opacity="0.45">
+              <path d="M132 88L192 148" />
+              <path d="M120 112L188 180" />
+              <path d="M124 148L168 192" />
+              <path d="M188 88L128 148" />
+              <path d="M200 112L132 180" />
+              <path d="M196 148L152 192" />
+            </g>
+          </svg>
+        `,
+        shaftoli: `
+          <svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shaftoli illyustratsiyasi">
+            <defs>
+              <radialGradient id="peachSkin" cx="35%" cy="30%" r="72%">
+                <stop offset="0%" stop-color="#FFD06B" />
+                <stop offset="48%" stop-color="#FF7F3F" />
+                <stop offset="100%" stop-color="#D83B28" />
+              </radialGradient>
+            </defs>
+            <ellipse cx="160" cy="196" rx="72" ry="12" fill="rgba(24,34,25,0.08)" />
+            <path d="M158 56C178 36 210 38 220 56C198 68 174 68 158 56Z" fill="#2E7D32" />
+            <path d="M158 46V68" stroke="#5A3E24" stroke-width="4" stroke-linecap="round" />
+            <path d="M160 66C124 62 96 92 98 130C100 168 134 190 160 190C186 190 220 168 222 130C224 92 196 62 160 66Z" fill="url(#peachSkin)" />
+            <path d="M160 72C154 106 156 146 160 186" stroke="#B62D1C" stroke-width="3" stroke-linecap="round" opacity="0.4" />
+            <ellipse cx="132" cy="102" rx="14" ry="8" transform="rotate(-24 132 102)" fill="#FFF5D6" opacity="0.42" />
+          </svg>
+        `,
+        limon: `
+          <svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Limon illyustratsiyasi">
+            <defs>
+              <radialGradient id="lemonBody" cx="35%" cy="30%" r="72%">
+                <stop offset="0%" stop-color="#FFF078" />
+                <stop offset="65%" stop-color="#FBC02D" />
+                <stop offset="100%" stop-color="#D89A06" />
+              </radialGradient>
+            </defs>
+            <ellipse cx="160" cy="194" rx="84" ry="12" fill="rgba(24,34,25,0.08)" />
+            <path d="M148 58C168 38 198 42 208 62C186 72 164 70 148 58Z" fill="#2E7D32" />
+            <path d="M84 126C84 94 114 74 152 74C190 74 220 94 220 126C220 158 190 178 152 178C114 178 84 158 84 126Z" fill="url(#lemonBody)" />
+            <circle cx="84" cy="126" r="10" fill="#E8B015" />
+            <circle cx="220" cy="126" r="10" fill="#D89A06" />
+            <circle cx="204" cy="144" r="46" fill="#FBC02D" />
+            <circle cx="204" cy="144" r="41" fill="#FFF8D2" />
+            <circle cx="204" cy="144" r="34" fill="#FFE059" />
+            <g stroke="#FFF8D2" stroke-width="3">
+              <line x1="204" y1="109" x2="204" y2="179" />
+              <line x1="169" y1="144" x2="239" y2="144" />
+              <line x1="179" y1="119" x2="229" y2="169" />
+              <line x1="229" y1="119" x2="179" y2="169" />
+            </g>
+          </svg>
+        `,
+        gilos: `
+          <svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gilos illyustratsiyasi">
+            <defs>
+              <radialGradient id="cherryGlow" cx="34%" cy="28%" r="68%">
+                <stop offset="0%" stop-color="#F04747" />
+                <stop offset="55%" stop-color="#B71C1C" />
+                <stop offset="100%" stop-color="#6B0B0B" />
+              </radialGradient>
+            </defs>
+            <ellipse cx="160" cy="198" rx="74" ry="11" fill="rgba(24,34,25,0.08)" />
+            <path d="M164 42C150 76 130 104 120 132" stroke="#3A6B29" stroke-width="4" stroke-linecap="round" />
+            <path d="M164 42C176 78 192 108 198 136" stroke="#3A6B29" stroke-width="4" stroke-linecap="round" />
+            <path d="M164 42C186 30 218 36 226 54C202 62 178 58 164 42Z" fill="#2E7D32" />
+            <circle cx="118" cy="154" r="34" fill="url(#cherryGlow)" />
+            <circle cx="198" cy="158" r="34" fill="url(#cherryGlow)" />
+            <ellipse cx="106" cy="140" rx="8" ry="5" transform="rotate(-30 106 140)" fill="#FFFFFF" opacity="0.38" />
+            <ellipse cx="186" cy="144" rx="8" ry="5" transform="rotate(-30 186 144)" fill="#FFFFFF" opacity="0.38" />
+          </svg>
+        `
+      };
+
+      const FRUITS = [
+        {
+          id: 'olma',
+          name: 'Olma',
+          category: "Bog' mevalari",
+          image: '/src/assets/images/fruit_olma_apple_1796809189403.jpg',
+          shortDesc:
+            'Qarsildoq va shirali bog‘ mevasi bo‘lib, kundalik ovqatlanishda eng keng tarqalgan tabiiy pektin manbaidir. Tarkibidagi antioksidantlar yurak faoliyatini qo‘llab-quvvatlaydi.',
+          origin: 'Markaziy Osiyo (Tyan-Shan tog‘ etaklari)',
+          calories: 52,
+          vitC: 4.6,
+          potassium: 107,
+          fiber: 2.4,
+          vitamins: 'C, B6, K vitaminlari, pektin',
+          season: 'Avgust – Noyabr (yil davomida saqlanadi)',
+          summary:
+            'Olma tarkibidagi eruvchan oziq tolalari va polifenollar ovqat hazm qilish jarayonini me’yorlashtiradi hamda qondagi xolesterin darajasini muvozanatda saqlashga yordam beradi.',
+          benefits: [
+            'Pektin moddasi ichak mikroflorasini sog‘lomlashtiradi',
+            'Kvertsetin antioksidanti yurak-qon tomir tizimini himoya qiladi',
+            'Past kaloriyali bo‘lgani uchun vazn nazoratida qulay tanlov'
+          ]
+        },
+        {
+          id: 'apelsin',
+          name: 'Apelsin',
+          category: 'Sitrus mevalar',
+          image: '/src/assets/images/fruit_apelsin_orange_1796809189875.jpg',
+          shortDesc:
+            'Quyoshli sitrus mevasi o‘zining tetiklashtiruvchi xushbo‘y hidi va C vitaminiga boyligi bilan ajralib turadi. Qish va bahor mavsumida immunitetni himoya qilishda beqiyos o‘rin tutadi.',
+          origin: 'Janubi-Sharqiy Osiyo va O‘rta yer dengizi',
+          calories: 47,
+          vitC: 53.2,
+          potassium: 181,
+          fiber: 2.4,
+          vitamins: 'C, B1 (tiamin), B9 (folat), kaliy',
+          season: 'Noyabr – Aprel',
+          summary:
+            'Bir dona o‘rtacha apelsin kattalar uchun zarur bo‘lgan kunlik C vitamini ehtiyojining qariyb 90 foizini qoplaydi va temir moddasining o‘zlashtirilishini kuchaytiradi.',
+          benefits: [
+            'Immun tizimini mustahkamlab, mavsumiy shamollash xavfini kamaytiradi',
+            'Kollagen ishlab chiqarilishini qo‘llab-quvvatlab, teri elastikligini saqlaydi',
+            'Sitrus flavonoidlari qon bosimini barqarorlashtirishga yordam beradi'
+          ]
+        },
+        {
+          id: 'qulupnay',
+          name: 'Qulupnay',
+          category: 'Rezavorlar',
+          image: '/src/assets/images/fruit_qulupnay_strawberry_1796809189672.jpg',
+          shortDesc:
+            'Bahorning eng sevimli rezavorlaridan biri bo‘lgan qulupnay nozik ta’mi va yorqin ifori bilan tanilgan. Tarkibidagi marganets va antioksidantlar hujayralarni erta qarishdan asraydi.',
+          origin: 'Yevropa va Shimoliy Amerika bog‘lari',
+          calories: 32,
+          vitC: 58.8,
+          potassium: 153,
+          fiber: 2.0,
+          vitamins: 'C, B9 (foliy kislotasi), marganets',
+          season: 'Aprel – Iyun',
+          summary:
+            'Qulupnay kaloriyasi juda past bo‘lishiga qaramay, antotsianinlar va C vitaminiga nihoyatda boy bo‘lib, yurak salomatligi va miya faoliyati uchun foydali hisoblanadi.',
+          benefits: [
+            'Qon tomirlar devorini mustahkamlovchi antotsianinlarga boy',
+            'Glikemik indeksi past bo‘lib, qand miqdorini keskin oshirmaydi',
+            'Teri salomatligi va ko‘rish qobiliyatini qo‘llab-quvvatlaydi'
+          ]
+        },
+        {
+          id: 'anor',
+          name: 'Anor',
+          category: "Bog' mevalari",
+          image: '/src/assets/images/fruit_anor_pomegranate_1796809190514.jpg',
+          shortDesc:
+            'O‘zbekiston bog‘larining faxri bo‘lgan anor ruby rangli shirali donalari va shifobaxsh xususiyatlari bilan qadrlanadi. U qon tarkibini yaxshilash va organizmni quvvatlantirishda mashhur.',
+          origin: 'Markaziy Osiyo va Eron hududlari',
+          calories: 83,
+          vitC: 10.2,
+          potassium: 236,
+          fiber: 4.0,
+          vitamins: 'C, K, B9 vitaminlari, punikalagin',
+          season: 'Sentyabr – Dekabr',
+          summary:
+            'Anor tarkibida ko‘k choyga nisbatan bir necha barobar ko‘proq antioksidantlar mavjud bo‘lib, yallig‘lanishga qarshi kurashish va qon aylanishini yaxshilashda faol ishtirok etadi.',
+          benefits: [
+            'Gemoglobin darajasini saqlash va charchoqni kamaytirishga ko‘maklashadi',
+            'Kuchli polifenollar bo‘g‘imlar va yurak salomatligini himoya qiladi',
+            'Qon bosimini tabiiy ravishda pasaytirishga yordam beradi'
+          ]
+        },
+        {
+          id: 'mango',
+          name: 'Mango',
+          category: 'Tropik mevalar',
+          image: '/src/assets/images/fruit_mango_tropical_1796809190755.jpg',
+          shortDesc:
+            'Tropik o‘lkalarning shirin va sersuv mevasi mango A va C vitaminlarining haqiqiy xazinasidir. Uning qaymoqsimon eti organizmga tez hazm bo‘ladigan tabiiy energiya beradi.',
+          origin: 'Janubiy Osiyo (Hindiston va Myanma)',
+          calories: 60,
+          vitC: 36.4,
+          potassium: 168,
+          fiber: 1.6,
+          vitamins: 'A (beta-karotin), C, E, B6 vitaminlari',
+          season: 'May – Sentyabr',
+          summary:
+            'Mango tarkibidagi beta-karotin va amilaza fermentlari nafaqat ko‘z nurini asraydi, balki oqsillar va uglevodlarning hazm bo‘lishini yengillashtiradi.',
+          benefits: [
+            'Beta-karotin ko‘rish o‘tkirligini saqlashda muhim rol o‘ynaydi',
+            'Tabiiy ovqat hazm qilish fermentlari oshqozon faoliyatini qo‘llab-quvvatlaydi',
+            'Teri va sochlarning sog‘lom ko‘rinishini tiklashga yordam beradi'
+          ]
+        },
+        {
+          id: 'banan',
+          name: 'Banan',
+          category: 'Tropik mevalar',
+          svgKey: 'banan',
+          shortDesc:
+            'Sportchilar va faol hayot tarzi tarafdorlarining sevimli mevasi bo‘lgan banan kaliy va B6 vitaminiga boy. U mushaklar faoliyatini tiklab, uzoq vaqt to‘qlik hissini beradi.',
+          origin: 'Janubi-Sharqiy Osiyo va Tropik Amerika',
+          calories: 89,
+          vitC: 8.7,
+          potassium: 358,
+          fiber: 2.6,
+          vitamins: 'B6, C vitaminlari, kaliy, magniy',
+          season: 'Yil davomida mavjud',
+          summary:
+            'Banan tez o‘zlashtiriladigan tabiiy uglevodlar va rezistent kraxmalni o‘zida mujassam etgan bo‘lib, yurak ritmini va asab tizimini muvozanatlashtiradi.',
+          benefits: [
+            'Yuqori kaliy miqdori qon bosimini me’yorda ushlashga yordam beradi',
+            'Jismoniy mashqlardan keyin mushaklardagi charchoqni tez ketkazadi',
+            'Triptofan aminokislotasi kayfiyatni ko‘tarishga ijobiy ta’sir ko‘rsatadi'
+          ]
+        },
+        {
+          id: 'uzum',
+          name: 'Uzum',
+          category: "Bog' mevalari",
+          svgKey: 'uzum',
+          shortDesc:
+            'O‘zbek quyoshi ostida pishgan uzum boshlari shirin ta’mi va resveratrol moddasiga boyligi bilan mashhur. Yangi uzum va mayiz yurak hamda miya faoliyati uchun foydali ozuqa hisoblanadi.',
+          origin: 'O‘rta Osiyo va Kavkaz hududlari',
+          calories: 69,
+          vitC: 3.2,
+          potassium: 191,
+          fiber: 0.9,
+          vitamins: 'K, C, B6 vitaminlari, resveratrol',
+          season: 'Iyul – Oktyabr',
+          summary:
+            'Uzum po‘stlog‘idagi resveratrol va flavonoidlar tomirlarning egiluvchanligini oshiradi hamda xotira va diqqatni jamlash qobiliyatini qo‘llab-quvvatlaydi.',
+          benefits: [
+            'Resveratrol moddasi yurak va qon tomirlar salomatligini himoyalaydi',
+            'Tabiiy glyukoza miya faoliyati uchun tezkor quvvat manbaidir',
+            'K vitamini suyak to‘qimalarining mustahkamligini oshiradi'
+          ]
+        },
+        {
+          id: 'kivi',
+          name: 'Kivi',
+          category: 'Tropik mevalar',
+          svgKey: 'kivi',
+          shortDesc:
+            'Zumrad rangli eti va mayin nordon-shirin ta’mi bilan kivi vitamin C miqdori bo‘yicha ko‘plab sitruslardan ustun turadi. U kechki ovqatdan keyin hazm qilishni yengillashtiruvchi aktinidin fermentini saqlaydi.',
+          origin: 'Sharqiy Osiyo va Yangi Zelandiya',
+          calories: 61,
+          vitC: 92.7,
+          potassium: 312,
+          fiber: 3.0,
+          vitamins: 'C, K, E vitaminlari, folat, kaliy',
+          season: 'Oktyabr – Mart',
+          summary:
+            'Kivi tarkibidagi aktinidin fermenti va eruvchan hamda erimas tolalar kombinatsiyasi oshqozon-ichak harakatini yaxshilab, uyqu sifatiga ham ijobiy ta’sir qiladi.',
+          benefits: [
+            'Bir dona kivi kunlik C vitamini me’yorini to‘liq qoplay oladi',
+            'Aktinidin fermenti og‘ir oqsilli taomlarni hazm qilishga yordam beradi',
+            'E vitamini va lutein ko‘z to‘r pardasini himoya qiladi'
+          ]
+        },
+        {
+          id: 'ananas',
+          name: 'Ananas',
+          category: 'Tropik mevalar',
+          svgKey: 'ananas',
+          shortDesc:
+            'Xushbo‘y va sersuv ananas bromelayn nomli noyob o‘simlik fermentiga ega yagona keng tarqalgan mevadir. U organizmdagi moddalar almashinuvini faollashtirib, yengillik hissi bag‘ishlaydi.',
+          origin: 'Janubiy Amerika (Braziliya va Paragvay)',
+          calories: 50,
+          vitC: 47.8,
+          potassium: 109,
+          fiber: 1.4,
+          vitamins: 'C, B1, marganets, bromelayn',
+          season: 'Mart – Iyul (yil bo‘yi import)',
+          summary:
+            'Ananas tarkibidagi marganets suyak rivojlanishi uchun zarur bo‘lsa, bromelayn yallig‘lanish jarayonlarini yumshatish va oqsillarni parchalashda muhim ahamiyatga ega.',
+          benefits: [
+            'Bromelayn fermenti shish va yallig‘lanishlarni kamaytirishga yordam beradi',
+            'Marganets minerali suyak va biriktiruvchi to‘qimalarni mustahkamlaydi',
+            'Yuqori suv va tola tarkibi chanqoqni bosib, hazmni yaxshilaydi'
+          ]
+        },
+        {
+          id: 'shaftoli',
+          name: 'Shaftoli',
+          category: "Bog' mevalari",
+          svgKey: 'shaftoli',
+          shortDesc:
+            'Baxmal po‘stli va asaldek shirin shaftoli yoz faslining eng nozik mevalaridan biridir. U terini namlantiruvchi vitaminlar va yumshoq oziq tolalariga boy.',
+          origin: 'Qadimgi Xitoy va Markaziy Osiyo bog‘lari',
+          calories: 39,
+          vitC: 6.6,
+          potassium: 190,
+          fiber: 1.5,
+          vitamins: 'A, C, E vitaminlari, kaliy',
+          season: 'Iyun – Sentyabr',
+          summary:
+            'Shaftoli kam kaloriyali bo‘lishiga qaramay, beta-karotin va polifenollarga boy bo‘lib, terini quyosh nurlarining zararli ta’siridan himoya qilishga ko‘maklashadi.',
+          benefits: [
+            'A va C vitaminlari teri rangini tiniqlashtiradi va namlikni saqlaydi',
+            'Past kaloriyasi tufayli yozgi yengil desert sifatida ideal',
+            'Kaliy va tolalar yurak hamda hazm tizimi ishini qo‘llab-quvvatlaydi'
+          ]
+        },
+        {
+          id: 'limon',
+          name: 'Limon',
+          category: 'Sitrus mevalar',
+          svgKey: 'limon',
+          shortDesc:
+            'O‘zbekiston issiqxonalari va bog‘larida yetishtiriladigan yupqa po‘stli limon o‘zining kuchli antiseptik va tetiklashtiruvchi xususiyati bilan mashhur. Choy va taomlarga qo‘shilganda foydali moddalar singishini oshiradi.',
+          origin: 'Janubiy Osiyo va O‘zbekiston (Toshkent navlari)',
+          calories: 29,
+          vitC: 53.0,
+          potassium: 138,
+          fiber: 2.8,
+          vitamins: 'C vitamini, limon kislotasi, bioflavonoidlar',
+          season: 'Noyabr – Mart (issiqxonada yil davomida)',
+          summary:
+            'Limon suvidagi sitratlar buyraklarda tosh hosil bo‘lish xavfini kamaytiradi, efir moylari esa diqqatni jamlash va charchoqni bartaraf etishga yordam beradi.',
+          benefits: [
+            'Limon kislotasi buyrak salomatligini qo‘llab-quvvatlaydi',
+            'O‘simlik mahsulotlaridagi temir moddasining so‘rilishini kuchaytiradi',
+            'Immunitetni ko‘tarib, nafas yo‘llari shamollashida foyda beradi'
+          ]
+        },
+        {
+          id: 'gilos',
+          name: 'Gilos',
+          category: 'Rezavorlar',
+          svgKey: 'gilos',
+          shortDesc:
+            'May va iyun oylarining ilk tuhfasi bo‘lgan gilos shirali qizil rangi va tabiiy melatonin moddasiga boyligi bilan qadrlanadi. U bo‘g‘imlardagi og‘riqni yengillashtirish va tinch uyquni ta’minlashga yordam beradi.',
+          origin: 'Kichik Osiyo va Farg‘ona vodiysi bog‘lari',
+          calories: 63,
+          vitC: 7.0,
+          potassium: 222,
+          fiber: 2.1,
+          vitamins: 'C, A vitaminlari, melatonin, antotsianinlar',
+          season: 'May – Iyun',
+          summary:
+            'Gilos tabiiy melatonin va antotsianinlar manbai bo‘lib, jismoniy zo‘riqishdan keyingi tiklanishni tezlashtiradi va kechki uyqu maromini tartibga soladi.',
+          benefits: [
+            'Tabiiy melatonin uyqu sifatini yaxshilashga ko‘maklashadi',
+            'Antotsianinlar bo‘g‘im va mushaklardagi yallig‘lanishni pasaytiradi',
+            'Kaliy yurak-qon tomir tizimi bosimini me’yorlashtiradi'
+          ]
+        }
+      ];
+
+      const ARTICLES = [
+        {
+          id: 'mavsumiy',
+          number: '01',
+          readTime: '4 daqiqa o‘qish',
+          title: 'Mavsumiy mevalarning ahamiyati',
+          excerpt:
+            'Tabiat har bir faslga mos ravishda inson organizmi ehtiyoj sezadigan vitamin va minerallarni yetishtiradi. Nima uchun mavsumiy mevalar eng mazali va foydali bo‘ladi?',
+          paragraphs: [
+            'Mavsumiy mevalar o‘z vaqtida quyosh nuri va tuproqdan tabiiy ozuqa olib pishadi. Uzoq masofalarga tashish uchun xomligicha uzilgan mevalarga qaraganda, o‘z mavsumida terilgan hosilda C vitamini, antioksidantlar va tabiiy shakar muvozanati ancha yuqori bo‘ladi.',
+            'Bahorda qulupnay va gilos qishdan keyingi vitamin tanqisligini to‘ldirsa, yozda shaftoli va uzum issiq kunlarda suv-tuz balansini saqlaydi. Kuz va qishda esa anor, olma hamda sitrus mevalar organizmni sovuq ob-havoga tayyorlaydi.'
+          ],
+          tips: [
+            'Bozor yoki do‘kondan meva tanlayotganda mahalliy va mavsumiy navlarga ustunlik bering.',
+            'Haftalik menyuni faslga qarab yangilab borish mikroelementlar xilma-xilligini ta’minlaydi.',
+            'Mavsum avjida olingan mevalarni qisqa muddatda yangiligicha iste’mol qilish eng foydalidir.'
+          ]
+        },
+        {
+          id: 'immunitet',
+          number: '02',
+          readTime: '5 daqiqa o‘qish',
+          title: 'Immunitetni oshiruvchi mevalar',
+          excerpt:
+            'Sovuq kunlar va mavsum o‘zgarishida organizmning himoya kuchini tabiiy yo‘l bilan mustahkamlash uchun qaysi mevalarni kundalik ratsionga kiritish kerak?',
+          paragraphs: [
+            'Immunitet tizimi samarali ishlashi uchun birgina C vitamini emas, balki A, E, B6 vitaminlari hamda polifenollar majmuasi zarur. Apelsin, limon va kivi oq qon hujayralari faolligini oshirsa, anor va qulupnay hujayralarni oksidlanish stressidan himoyalaydi.',
+            'Mevalarni turli ranglar bo‘yicha tanlash eng oson usuldir: qizil (anor, qulupnay), to‘q sariq (apelsin, mango) va yashil (kivi) mevalarning uyg‘unligi himoya tizimini har tomonlama quvvatlaydi.'
+          ],
+          tips: [
+            'Ertalabki nonushtaga bir dona kivi yoki yarimta apelsin qo‘shing.',
+            'Limonni qaynoq choyga emas, biroz iligan suv yoki choyga soling — shunda C vitamini saqlanib qoladi.',
+            'Anor donalarini salatlar yoki yogurt bilan birga iste’mol qilish antioksidant ta’sirni oshiradi.'
+          ]
+        },
+        {
+          id: 'saqlash',
+          number: '03',
+          readTime: '3 daqiqa o‘qish',
+          title: 'Mevalarni to‘g‘ri saqlash sirlari',
+          excerpt:
+            'Har bir meva harorat va namlikka turlicha javob beradi. Banan, olma, qulupnay va sitrus mevalarning yangiligini uzoqroq saqlashning oddiy qoidalari.',
+          paragraphs: [
+            'Ko‘pchilik barcha mevalarni darhol muzlatkichga joylashtiradi, ammo bu hamma meva uchun to‘g‘ri emas. Masalan, banan, mango va xom shaftoli xona haroratida pishib yetiladi; muzlatkichning sovug‘i ularning ta’mi va tuzilishini buzishi mumkin.',
+            'Aksincha, qulupnay va gilos kabi nozik rezavorlarni yuvmasdan quruq idishda muzlatkichda saqlash va faqat yeyishdan oldin chayish kerak. Olma esa etilen gazini ko‘p ajratgani sababli uni boshqa nozik mevalardan alohida bo‘lmada saqlash ma’qul.'
+          ],
+          tips: [
+            'Rezavorlarni iste’mol qilishdan aynan oldin yuving — ortiqcha namlik tez buzilishga olib keladi.',
+            'Banan va avokado kabi tropik mevalarni xona haroratida, to‘g‘ridan-to‘g‘ri quyosh nuri tushmaydigan joyda saqlang.',
+            'Sitrus mevalarni havo aylanib turadigan to‘r xaltada yoki muzlatkichning sabzavotlar tortmasida saqlash ularning suvliligini asraydi.'
+          ]
+        }
+      ];
+
+      let activeCategory = 'Barchasi';
+      let searchQuery = '';
+      let activeSort = 'name';
+      let lastFocusedEl = null;
+
+      const fruitGridEl = document.getElementById('fruitGrid');
+      const catalogCountEl = document.getElementById('catalogCount');
+      const searchInputEl = document.getElementById('fruitSearchInput');
+      const searchClearEl = document.getElementById('searchClearBtn');
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const sortBtns = document.querySelectorAll('.sort-btn');
+      const vitaminTableBodyEl = document.getElementById('vitaminTableBody');
+      const articlesGridEl = document.getElementById('articlesGrid');
+
+      const fruitModalEl = document.getElementById('fruitModal');
+      const fruitModalContentEl = document.getElementById('fruitModalContent');
+      const fruitModalCloseEl = document.getElementById('fruitModalClose');
+
+      const articleModalEl = document.getElementById('articleModal');
+      const articleModalContentEl = document.getElementById('articleModalContent');
+      const articleModalCloseEl = document.getElementById('articleModalClose');
+
+      const mobileMenuBtnEl = document.getElementById('mobileMenuBtn');
+      const mobileDrawerEl = document.getElementById('mobileDrawer');
+
+      const newsletterFormEl = document.getElementById('newsletterForm');
+      const newsletterEmailEl = document.getElementById('newsletterEmail');
+      const newsletterFeedbackEl = document.getElementById('newsletterFeedback');
+
+      function renderMediaMarkup(fruit, isModal = false) {
+        if (fruit.image) {
+          const fallbackStyle = isModal
+            ? 'display:none;width:100%;height:100%;align-items:center;justify-content:center;padding:24px;text-align:center;font-family:var(--font-display);font-size:1.5rem;color:var(--green);background:var(--bg-cream);'
+            : 'display:none;width:100%;height:100%;align-items:center;justify-content:center;padding:20px;text-align:center;font-family:var(--font-display);font-size:1.35rem;color:var(--green);background:var(--bg-cream);';
+          return `
+            <img
+              src="${fruit.image}"
+              alt="${fruit.name} — ${fruit.category}"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+            />
+            <div style="${fallbackStyle}">${fruit.name}</div>
+          `;
+        }
+        return `<div class="fruit-svg-art">${FRUIT_SVGS[fruit.svgKey] || ''}</div>`;
+      }
+
+      function getFilteredFruits() {
+        const normalizedQuery = searchQuery.trim().toLowerCase();
+        return FRUITS.filter((fruit) => {
+          const matchesCategory = activeCategory === 'Barchasi' || fruit.category === activeCategory;
+          const matchesSearch =
+            !normalizedQuery ||
+            fruit.name.toLowerCase().includes(normalizedQuery) ||
+            fruit.category.toLowerCase().includes(normalizedQuery);
+          return matchesCategory && matchesSearch;
+        });
+      }
+
+      function renderCatalog() {
+        const filtered = getFilteredFruits();
+        catalogCountEl.textContent = `${filtered.length} ta meva ko‘rsatilmoqda`;
+
+        if (filtered.length === 0) {
+          fruitGridEl.innerHTML = `
+            <div class="empty-state">
+              <h3>So‘rovingiz bo‘yicha meva topilmadi</h3>
+              <p>Qidiruv so‘zini o‘zgartirib ko‘ring yoki barcha toifalarni qayta tiklang.</p>
+              <button type="button" id="resetCatalogBtn" class="reset-filter-btn">Barcha mevalarni ko‘rsatish</button>
+            </div>
+          `;
+          const resetBtn = document.getElementById('resetCatalogBtn');
+          if (resetBtn) {
+            resetBtn.addEventListener('click', () => {
+              activeCategory = 'Barchasi';
+              searchQuery = '';
+              searchInputEl.value = '';
+              searchClearEl.classList.remove('is-visible');
+              updateCategoryButtons();
+              renderCatalog();
+            });
+          }
+          return;
+        }
+
+        fruitGridEl.innerHTML = filtered
+          .map(
+            (fruit) => `
+            <article class="fruit-card">
+              <div class="fruit-card-media">
+                ${renderMediaMarkup(fruit)}
+              </div>
+              <div class="fruit-card-body">
+                <div class="fruit-meta-line">
+                  <span class="fruit-meta-cat">${fruit.category}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>${fruit.calories} kkal / 100 g</span>
+                </div>
+                <h3 class="fruit-title">${fruit.name}</h3>
+                <p class="fruit-desc">${fruit.shortDesc}</p>
+                <button
+                  type="button"
+                  class="fruit-detail-btn"
+                  data-fruit-id="${fruit.id}"
+                >
+                  Batafsil ma'lumot
+                </button>
+              </div>
+            </article>
+          `
+          )
+          .join('');
+      }
+
+      function updateCategoryButtons() {
+        filterBtns.forEach((btn) => {
+          const isMatch = btn.dataset.category === activeCategory;
+          btn.classList.toggle('is-active', isMatch);
+          btn.setAttribute('aria-selected', String(isMatch));
+        });
+      }
+
+      function renderVitaminTable() {
+        const sorted = [...FRUITS].sort((a, b) => {
+          if (activeSort === 'calories') return a.calories - b.calories;
+          if (activeSort === 'vitC') return b.vitC - a.vitC;
+          if (activeSort === 'potassium') return b.potassium - a.potassium;
+          return a.name.localeCompare(b.name, 'uz');
+        });
+
+        vitaminTableBodyEl.innerHTML = sorted
+          .map(
+            (fruit) => `
+            <tr>
+              <td>
+                <button type="button" class="table-fruit-btn" data-fruit-id="${fruit.id}">
+                  ${fruit.name}
+                </button>
+              </td>
+              <td>${fruit.category}</td>
+              <td class="num-cell">${fruit.calories} kkal</td>
+              <td class="num-cell">${fruit.vitC} mg</td>
+              <td class="num-cell">${fruit.potassium} mg</td>
+              <td class="num-cell">${fruit.fiber} g</td>
+              <td>${fruit.vitamins}</td>
+            </tr>
+          `
+          )
+          .join('');
+      }
+
+      function renderArticles() {
+        articlesGridEl.innerHTML = ARTICLES.map(
+          (article) => `
+          <article class="article-card">
+            <div class="article-index-row">
+              <span class="article-number">${article.number}</span>
+              <span>${article.readTime}</span>
+            </div>
+            <h3 class="article-title">${article.title}</h3>
+            <p class="article-excerpt">${article.excerpt}</p>
+            <button type="button" class="article-read-btn" data-article-id="${article.id}">
+              Maqolani o‘qish
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </article>
+        `
+        ).join('');
+      }
+
+      function openFruitModal(fruitId, triggerEl) {
+        const fruit = FRUITS.find((item) => item.id === fruitId);
+        if (!fruit) return;
+
+        lastFocusedEl = triggerEl || document.activeElement;
+
+        fruitModalContentEl.innerHTML = `
+          <div class="modal-fruit-layout">
+            <div class="modal-fruit-media">
+              ${renderMediaMarkup(fruit, true)}
+            </div>
+            <div class="modal-fruit-body">
+              <p class="modal-kicker">${fruit.category} · ${fruit.season}</p>
+              <h2 id="fruitModalTitle" class="modal-title">${fruit.name}</h2>
+              <p class="modal-summary">${fruit.summary}</p>
+
+              <div class="modal-specs-grid">
+                <div class="spec-box">
+                  <span class="spec-label">Kelib chiqishi</span>
+                  <span class="spec-value">${fruit.origin}</span>
+                </div>
+                <div class="spec-box">
+                  <span class="spec-label">100 g uchun kaloriya</span>
+                  <span class="spec-value">${fruit.calories} kkal</span>
+                </div>
+                <div class="spec-box">
+                  <span class="spec-label">Asosiy vitaminlar</span>
+                  <span class="spec-value">${fruit.vitamins}</span>
+                </div>
+                <div class="spec-box">
+                  <span class="spec-label">C vitamini / Kaliy (100 g)</span>
+                  <span class="spec-value">${fruit.vitC} mg / ${fruit.potassium} mg</span>
+                </div>
+              </div>
+
+              <h3 class="benefits-heading">Sog‘liq uchun foydalari</h3>
+              <ul class="benefits-list">
+                ${fruit.benefits.map((b) => `<li>${b}</li>`).join('')}
+              </ul>
+            </div>
+          </div>
+        `;
+
+        fruitModalEl.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+        fruitModalCloseEl.focus();
+      }
+
+      function openArticleModal(articleId, triggerEl) {
+        const article = ARTICLES.find((item) => item.id === articleId);
+        if (!article) return;
+
+        lastFocusedEl = triggerEl || document.activeElement;
+
+        articleModalContentEl.innerHTML = `
+          <div class="article-modal-body">
+            <p class="modal-kicker">${article.number} · ${article.readTime}</p>
+            <h2 id="articleModalTitle" class="modal-title">${article.title}</h2>
+            ${article.paragraphs.map((p) => `<p>${p}</p>`).join('')}
+            <h3 class="benefits-heading" style="margin-top: 20px;">Amaliy tavsiyalar</h3>
+            <ul>
+              ${article.tips.map((tip) => `<li>${tip}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+
+        articleModalEl.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+        articleModalCloseEl.focus();
+      }
+
+      function closeAllModals() {
+        const wasOpen =
+          fruitModalEl.classList.contains('is-open') ||
+          articleModalEl.classList.contains('is-open');
+        fruitModalEl.classList.remove('is-open');
+        articleModalEl.classList.remove('is-open');
+        document.body.style.overflow = '';
+        if (wasOpen && lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+          lastFocusedEl.focus();
+          lastFocusedEl = null;
+        }
+      }
+
+      // Event Listeners
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.category || 'Barchasi';
+          updateCategoryButtons();
+          renderCatalog();
+        });
+      });
+
+      sortBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeSort = btn.dataset.sort || 'name';
+          sortBtns.forEach((item) => item.classList.toggle('is-active', item === btn));
+          renderVitaminTable();
+        });
+      });
+
+      searchInputEl.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        searchClearEl.classList.toggle('is-visible', searchQuery.trim().length > 0);
+        renderCatalog();
+      });
+
+      searchInputEl.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          const catalogSection = document.getElementById('katalog');
+          if (catalogSection) {
+            catalogSection.scrollIntoView({ behavior: 'smooth' });
+          }
+        }
+      });
+
+      searchClearEl.addEventListener('click', () => {
+        searchQuery = '';
+        searchInputEl.value = '';
+        searchClearEl.classList.remove('is-visible');
+        renderCatalog();
+        searchInputEl.focus();
+      });
+
+      fruitGridEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.fruit-detail-btn');
+        if (btn && btn.dataset.fruitId) {
+          openFruitModal(btn.dataset.fruitId, btn);
+        }
+      });
+
+      vitaminTableBodyEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.table-fruit-btn');
+        if (btn && btn.dataset.fruitId) {
+          openFruitModal(btn.dataset.fruitId, btn);
+        }
+      });
+
+      articlesGridEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.article-read-btn');
+        if (btn && btn.dataset.articleId) {
+          openArticleModal(btn.dataset.articleId, btn);
+        }
+      });
+
+      fruitModalCloseEl.addEventListener('click', closeAllModals);
+      articleModalCloseEl.addEventListener('click', closeAllModals);
+
+      [fruitModalEl, articleModalEl].forEach((modal) => {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) {
+            closeAllModals();
+          }
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeAllModals();
+        }
+      });
+
+      mobileMenuBtnEl.addEventListener('click', () => {
+        const isOpen = mobileDrawerEl.classList.toggle('is-open');
+        mobileMenuBtnEl.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      mobileDrawerEl.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileDrawerEl.classList.remove('is-open');
+          mobileMenuBtnEl.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      newsletterFormEl.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const emailVal = newsletterEmailEl.value.trim();
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailPattern.test(emailVal)) {
+          newsletterFeedbackEl.textContent = 'Iltimos, to‘g‘ri elektron pochta manzilini kiriting.';
+          newsletterFeedbackEl.classList.add('is-error');
+          newsletterEmailEl.focus();
+          return;
+        }
+
+        newsletterFeedbackEl.textContent =
+          'Rahmat! Haftalik foydali tavsiyalarga obuna muvaffaqiyatli rasmiylashtirildi.';
+        newsletterFeedbackEl.classList.remove('is-error');
+        newsletterFormEl.reset();
+      });
+
+      // Highlight active nav link on scroll
+      const navLinks = document.querySelectorAll('.primary-nav .nav-link');
+      const sections = ['bosh-sahifa', 'katalog', 'vitaminlar', 'maqolalar']
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+
+      window.addEventListener(
+        'scroll',
+        () => {
+          const scrollPos = window.scrollY + 120;
+          let currentId = 'bosh-sahifa';
+          sections.forEach((sec) => {
+            if (sec.offsetTop <= scrollPos) {
+              currentId = sec.id;
+            }
+          });
+          navLinks.forEach((link) => {
+            link.classList.toggle('is-active', link.getAttribute('href') === `#${currentId}`);
+          });
+        },
+        { passive: true }
+      );
+
+      // Initial render
+      renderCatalog();
+      renderVitaminTable();
+      renderArticles();
+    </script>
+  </body>
+</html>
